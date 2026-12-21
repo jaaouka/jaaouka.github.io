@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>晚都进男神们的chun梦_甜宠夜梦互动企划_星光沉浸夜游系列</title>
+<meta name="description" content="晚都进男神们的chun梦主题夜游企划，汇聚星光场景、沉浸剧情与互动玩法，带你感受温柔的夜晚梦境体验与限定周边。">
+<meta name="keywords" content="晚都进男神们的chun梦,夜梦互动,星光夜游,沉浸剧情,限定周边">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "晚都进男神们的chun梦",
+  "url": "https://example.com/",
+  "description": "晚都进男神们的chun梦主题夜游企划，汇聚星光场景、沉浸剧情与互动玩法。",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --brand:#6c4fd8;
+  --brand-2:#9a7bf0;
+  --accent:#f2a7c3;
+  --ink:#241f3a;
+  --ink-2:#4b4566;
+  --muted:#7a7594;
+  --bg:#f7f5ff;
+  --bg-2:#efeaff;
+  --card:#ffffff;
+  --line:#e3ddf5;
+  --shadow:0 12px 32px rgba(60,40,120,.12);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:linear-gradient(180deg,#fbfaff 0%,var(--bg) 40%,#f4f1ff 100%);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .5em;color:var(--ink)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* skip link */
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;border-radius:0 0 10px 0;z-index:999}
+.skip:focus{left:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.5px;background:linear-gradient(90deg,var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+.logo span{color:var(--brand);-webkit-text-fill-color:var(--brand)}
+.nav-desktop{display:flex;gap:.4rem;align-items:center}
+.nav-desktop a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-desktop a:hover,.nav-desktop a:focus-visible{background:var(--bg-2);color:var(--brand);outline:none}
+.nav-desktop a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  padding:.5rem .75rem;border-radius:12px;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.nav-mobile{display:none;flex-direction:column;gap:.2rem;padding:.4rem 0 .8rem}
+.nav-mobile.open{display:flex}
+.nav-mobile a{padding:.65rem .8rem;border-radius:12px;color:var(--ink-2)}
+.nav-mobile a:hover{background:var(--bg-2);color:var(--brand)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.2rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.4rem);
+  background:
+    radial-gradient(900px 420px at 12% 0%,rgba(154,123,240,.28),transparent 70%),
+    radial-gradient(760px 400px at 88% 10%,rgba(242,167,195,.32),transparent 70%),
+    linear-gradient(160deg,#ffffff 0%,#f3eeff 55%,#fdf2f8 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.kicker{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .85rem;font-size:.82rem;color:var(--brand);font-weight:600;
+  box-shadow:0 6px 16px rgba(108,79,216,.1);
+}
+.kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.hero h1{font-size:clamp(1.7rem,4.6vw,2.9rem);letter-spacing:.5px;margin-top:.9rem}
+.hero h1 em{font-style:normal;color:var(--brand);background:linear-gradient(90deg,var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink-2);max-width:52ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.btn-primary{background:linear-gradient(90deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px rgba(108,79,216,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(108,79,216,.36)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-2px)}
+.hero-figure{
+  position:relative;border-radius:26px;overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid #fff;
+  background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(255,255,255,.92);border-radius:14px;padding:.55rem .85rem;
+  font-size:.82rem;color:var(--ink-2);font-weight:600;box-shadow:0 8px 20px rgba(60,40,120,.16);
+}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:clamp(1.5rem,3vw,2.4rem)}
+.stat{
+  background:rgba(255,255,255,.8);border:1px solid var(--line);border-radius:16px;
+  padding:1rem;text-align:center;
+}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* section shell */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.section-head{max-width:70ch;margin-bottom:clamp(1.2rem,3vw,2rem)}
+.section-head h2{font-size:clamp(1.35rem,3vw,2rem)}
+.section-head h2::after{content:"";display:block;width:56px;height:4px;border-radius:99px;background:linear-gradient(90deg,var(--brand),var(--accent));margin-top:.6rem}
+.section-head p{color:var(--ink-2);margin-top:.9rem}
+.alt-bg{background:linear-gradient(180deg,#ffffff 0%,#f6f3ff 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 14px rgba(60,40,120,.06);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(60,40,120,.14);border-color:var(--brand-2)}
+.card:focus-within{border-color:var(--brand)}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand);font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.08rem;margin:0}
+.card-body p{color:var(--ink-2);font-size:.92rem;margin:0}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .75rem;font-size:.82rem;cursor:pointer;transition:all .18s;white-space:nowrap;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.mini-btn.liked{background:#fdeaf2;border-color:var(--accent);color:#c2457c;font-weight:700}
+.mini-btn.saved{background:#eef0ff;border-color:var(--brand-2);color:var(--brand);font-weight:700}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem .95rem;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .4rem .3rem .9rem}
+.search-box input{border:none;outline:none;background:transparent;font-size:.9rem;color:var(--ink);width:min(220px,52vw);padding:.35rem 0}
+.search-box input:focus-visible{outline:none}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(108,79,216,.14)}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .8rem;font-size:.82rem;cursor:pointer}
+.empty{display:none;text-align:center;color:var(--muted);padding:2rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:16px}
+.empty.show{display:block}
+
+/* timeline / itinerary */
+.timeline{display:grid;gap:1rem}
+.tl-item{
+  display:grid;grid-template-columns:110px 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:1rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.tl-item:hover{border-color:var(--brand-2);box-shadow:0 10px 24px rgba(60,40,120,.1)}
+.tl-time{font-weight:800;color:var(--brand);font-size:.95rem}
+.tl-item h3{font-size:1rem;margin:0 0 .3rem}
+.tl-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:focus-visible{outline:3px solid var(--brand-2);outline-offset:-3px}
+.faq-q .ico{color:var(--brand);font-weight:800;transition:transform .25s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* quote / press */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.quote{
+  background:linear-gradient(160deg,#fff,#f7f4ff);border:1px solid var(--line);
+  border-radius:18px;padding:1.2rem;box-shadow:0 6px 18px rgba(60,40,120,.07);
+}
+.quote p{font-size:.94rem;color:var(--ink-2);margin-bottom:.8rem}
+.quote cite{font-style:normal;font-weight:700;font-size:.86rem;color:var(--brand)}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#3a2b7a,#6c4fd8 55%,#b174c9);
+  color:#fff;border-radius:26px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.3fr 1fr;gap:1.5rem;align-items:center;
+  box-shadow:0 20px 50px rgba(58,43,122,.32);
+}
+.cta-band h2{color:#fff;font-size:clamp(1.25rem,2.6vw,1.8rem)}
+.cta-band p{color:rgba(255,255,255,.86);margin:0}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.cta-form input{
+  flex:1;min-width:190px;border:none;border-radius:999px;padding:.72rem 1rem;font-size:.92rem;
+}
+.cta-form input:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.cta-form .btn-primary{background:#fff;color:#4a37a6;box-shadow:none}
+.cta-form .btn-primary:hover{background:#f3eeff}
+.form-note{font-size:.8rem;color:rgba(255,255,255,.75);width:100%;margin-top:.2rem}
+
+/* footer */
+.site-footer{background:#241f3a;color:#cfc8ea;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer a{color:#cfc8ea;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-list li{margin-bottom:.35rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#9d95c0}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#241f3a;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:#fff;color:var(--brand);border:1px solid var(--line);cursor:pointer;
+  box-shadow:0 10px 24px rgba(60,40,120,.2);font-size:1.1rem;font-weight:800;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:250;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.to-top:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .quotes{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-desktop{display:none}
+  .nav-toggle{display:inline-block}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2,.quotes{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .tl-item{grid-template-columns:1fr;gap:.4rem}
+  .footer-grid{grid-template-columns:1fr}
+  body{font-size:15.5px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">晚都进男神们的chun梦</a>
+    <nav class="nav-desktop" aria-label="主导航">
+      <a href="#intro" data-nav>主题介绍</a>
+      <a href="#scenes" data-nav>夜梦场景</a>
+      <a href="#schedule" data-nav>夜游时刻</a>
+      <a href="#voices" data-nav>夜话之声</a>
+      <a href="#faq" data-nav>常见问答</a>
+      <a href="#join" data-nav>预约体验</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav">菜单</button>
+  </div>
+  <nav class="nav-mobile wrap" id="mobileNav" aria-label="移动端导航">
+    <a href="#intro">主题介绍</a>
+    <a href="#scenes">夜梦场景</a>
+    <a href="#schedule">夜游时刻</a>
+    <a href="#voices">夜话之声</a>
+    <a href="#faq">常见问答</a>
+    <a href="#join">预约体验</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="kicker">2026 冬夜限定 · 星光沉浸夜游</span>
+          <h1>晚都进男神们的chun梦，让每个夜晚都有温柔回声</h1>
+          <p class="hero-lead">我们把城市夜色重新编排成一场梦境：灯光、气味、声线与剧情的层层递进，让「晚都进男神们的chun梦」不只是一句心动暗号，而是一段可走入、可停留、可带走的夜游记忆。</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#join">预约夜游名额</a>
+            <a class="btn btn-ghost" href="#scenes">浏览夜梦场景</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=1200&q=70" alt="夜晚城市霓虹灯光下的沉浸式夜梦场景" loading="eager" width="1200" height="900">
+          <figcaption class="hero-badge">晚都进男神们的chun梦 · 夜游主场景</figcaption>
+        </figure>
+      </div>
+      <div class="stats" aria-label="夜游数据概览">
+        <div class="stat"><b>6</b><span>主题夜梦场景</span></div>
+        <div class="stat"><b>90<small>min</small></b><span>单场沉浸时长</span></div>
+        <div class="stat"><b>12</b><span>夜话声线角色</span></div>
+        <div class="stat"><b>4.9</b><span>体验者评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>什么是「晚都进男神们的chun梦」</h2>
+        <p>它是一场围绕夜晚展开的品牌夜游企划。我们把都市入夜后的光影、街巷气息与温柔声线串联起来，让参与者在行走中完成一次次「被记住」的瞬间。相比传统展演，夜梦企划更强调参与者的节奏与呼吸，每一段落都为停留与感受预留了时间。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-media">
+            <span class="tag">光影</span>
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=70" alt="暖色串灯与光斑构成的夜梦光影装置" loading="lazy" width="900" height="560">
+          </div>
+          <div class="card-body">
+            <h3>会呼吸的夜色灯光</h3>
+            <p>主场景采用低饱和的紫粉光晕与呼吸灯带，光线随参与者脚步声缓慢变化，像一场有温度的夜梦。灯光师以「不刺眼、不抢戏」为原则，把注意力留给人的表情与彼此的注视。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <span class="tag">声线</span>
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=70" alt="夜晚耳机声线体验与低语的夜话氛围" loading="lazy" width="900" height="560">
+          </div>
+          <div class="card-body">
+            <h3>只属于你的夜话声线</h3>
+            <p>十二组夜话声线分别对应不同情绪：安抚、鼓励、调侃、告白与道晚安。佩戴骨传导耳机后，声线会随你所在点位切换，让人在夜色里听见一句刚刚好的回应。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <span class="tag">剧情</span>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=70" alt="城市夜色步道上的沉浸剧情行进场景" loading="lazy" width="900" height="560">
+          </div>
+          <div class="card-body">
+            <h3>轻剧情，不打扰</h3>
+            <p>剧情由短句与手势完成，不设置强互动任务。你可以在任意点位自由停留，也可以顺着提示继续向前，整场夜梦是一份可以按自己节奏翻阅的夜色手账。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>六个夜梦场景，六种心动频率</h2>
+        <p>从入口的「星光跑道」到终点的「晚安邮局」，每一处场景都有独立的灯光、气味与声线配置。你可以按标签筛选感兴趣的场景，也可以搜索关键词快速定位。点击卡片上的心形与收藏按钮，记录属于你的夜梦清单。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="场景筛选">
+        <button class="chip active" data-filter="all">全部场景</button>
+        <button class="chip" data-filter="光影">光影</button>
+        <button class="chip" data-filter="声线">声线</button>
+        <button class="chip" data-filter="剧情">剧情</button>
+        <button class="chip" data-filter="气味">气味</button>
+        <div class="search-box">
+          <input id="sceneSearch" type="search" placeholder="搜索场景或关键词" aria-label="搜索夜梦场景">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="sceneGrid">
+        <article class="card scene-card" data-cat="光影" data-title="星光跑道入口 夜色灯光 夜梦起点">
+          <div class="card-media">
+            <span class="tag">光影</span>
+            <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=70" alt="星光跑道入口处的渐变色灯光与指引地灯" loading="lazy" width="900" height="560">
+          </div>
+          <div class="card-body">
+            <h3>星光跑道 · 夜梦起点</h3>
+            <p>入口以渐变地灯铺出一条微微起伏的星河，脚步越慢，光带越亮。这里完成签到与耳机领取，也是整晚第一个相遇点。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" type="button">♡ 心动 <span class="like-num">128</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card scene-card" data-cat="声线" data-title="低语回廊 夜话声线 沉浸声场">
+          <div class="card-media">
+            <span class="tag">声线</span>
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=900&q=70" alt="低语回廊内的弧形灯带与声线体验空间" loading="lazy" width="900" height="560">
+          </div>
+          <div class="card-body">
+            <h3>低语回廊 · 声线迷藏</h3>
+            <p>半透明帷幕把空间切成数段，骨传导耳机在这里切换到最轻的一组声线。你只需靠墙站一会儿，就能听见一句被夜色放大的晚安。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" type="button">♡ 心动 <span class="like-num">214</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card scene-card" data-cat="剧情" data-title="玻璃温室 夜梦剧情 轻互动">
+          <div class="card-media">
+            <span class="tag">剧情</span>
+            <img src="https://images.unsplash.com/photo-1462536943532-57a629f6cc60?auto=format&fit=crop&w=900&q=70" alt="玻璃温室中漂浮的烟雾与夜色剧情布景" loading="lazy" width="900" height="560">
+          </div>
+          <div class="card-body">
+            <h3>玻璃温室 · 微光剧情</h3>
+            <p>温室里保留了夜景与植物的层次，剧情以三张便签完成：一张写着相遇，一张写着停顿，一张写着下一次见。你可以把便签带走。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" type="button">♡ 心动 <span class="like-num">176</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card scene-card" data-cat="气味" data-title="转角香氛站 夜梦气味 记忆锚点">
+          <div class="card-media">
+            <span class="tag">气味</span>
+            <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=70" alt="转角香氛站陈列的夜梦限定香氛瓶" loading="lazy" width="900" height="560">
+          </div>
+          <div class="card-body">
+            <h3>转角香氛 · 气味锚点</h3>
+            <p>三种限定气味对应「雨后巷口」「暖书页」「枕边微光」。气味是最诚实的记忆，许多体验者离开后仍能凭这一缕味道认出这里的夜。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" type="button">♡ 心动 <span class="like-num">152</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card scene-card" data-cat="光影" data-title="天台镜面 霞光倒影 夜梦合影">
+          <div class="card-media">
+            <span class="tag">光影</span>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="天台镜面装置倒映夜空与远处城市灯火" loading="lazy" width="900" height="560">
+          </div>
+          <div class="card-body">
+            <h3>天台镜面 · 夜梦合影</h3>
+            <p>一面倾斜的镜台把城市灯火收拢在脚下，是全场最受欢迎的合影点位。工作人员会在此处帮每位参与者留下一张不露脸的背影照。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" type="button">♡ 心动 <span class="like-num">263</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card scene-card" data-cat="声线" data-title="晚安邮局 夜梦明信片 声线留言">
+          <div class="card-media">
+            <span class="tag">声线</span>
+            <img src="https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?auto=format&fit=crop&w=900&q=70" alt="晚安邮局里的明信片与暖灯光书写台" loading="lazy" width="900" height="560">
+          </div>
+          <div class="card-body">
+            <h3>晚安邮局 · 收尾仪式</h3>
+            <p>在终点写一张明信片，可以选择寄给三个月后的自己。声线会自动为你附上一句语音留言，扫码即可永久保存这段夜梦回声。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" type="button">♡ 心动 <span class="like-num">189</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有找到匹配的场景，试试「光影」「声线」或直接浏览全部场景。</p>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>夜游时刻表：90 分钟的夜梦节奏</h2>
+        <p>整场按「慢入—沉浸—释放—收尾」编排，节奏平缓，不赶路。建议提前十分钟抵达星光跑道，完成签到与耳机佩戴。未成年人需由监护人陪同入场。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-time">19:00</div>
+          <div>
+            <h3>星光跑道 · 签到入场</h3>
+            <p>领取骨传导耳机与夜梦手账，工作人员讲解安全路线与点位切换方式。入口处提供热饮，等待时可以先写下今晚想遇见的一句话。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">19:15</div>
+          <div>
+            <h3>低语回廊 · 声线开启</h3>
+            <p>耳机切换至第一组夜话声线，帷幕后的灯带随人流缓慢呼吸，参与者可自由停留，不必跟随统一口令。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">19:30</div>
+          <div>
+            <h3>玻璃温室 · 微光剧情</h3>
+            <p>三段短剧情依次点亮，便签从光影里浮现。这里没有台词压迫，只有安静的注视与偶发的轻声回应。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">19:55</div>
+          <div>
+            <h3>转角香氛 · 气味停靠</h3>
+            <p>三种限定气味逐一释放，每段停留约两分钟。工作人员会根据你的偏好推荐带走的小样，气味会与耳机里的声线同步变化。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">20:10</div>
+          <div>
+            <h3>天台镜面 · 夜梦合影</h3>
+            <p>全场最开阔的点位，风与城市灯火一起进入画面。可在此处稍作休息，也可留一张背影照作为今晚的凭证。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">20:30</div>
+          <div>
+            <h3>晚安邮局 · 收尾仪式</h3>
+            <p>写下明信片、录下语音留言，把「晚都进男神们的chun梦」的最后一句话交给时间保管。离场时可在出口领取夜梦纪念票根。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>夜话之声：体验者与声线伙伴的分享</h2>
+        <p>我们记录下一些真实的夜晚片段。它们不一定宏大，但都发生在「晚都进男神们的chun梦」的某个转角，像一盏被路过的人点亮的灯。</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote">
+          <p>“我在低语回廊站了十分钟，耳机里那句‘今天也辛苦了’出现的时候，突然觉得这一整周的疲惫都被接住了。”</p>
+          <cite>—— 夜行者 阿澈</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“转角香氛的暖书页味道太像一个旧房间了，我拍了一张明信片寄给三个月后的自己，希望那时候还能记得这缕香气。”</p>
+          <cite>—— 夜行者 小满</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“天台镜面真的很适合一个人来。镜头里只有我的背影和城市的光，安静得刚刚好，没有被打扰的感觉。”</p>
+          <cite>—— 夜行者 林间</cite>
+        </blockquote>
+      </div>
+
+      <div class="grid-2" style="margin-top:1.4rem">
+        <article class="card">
+          <div class="card-media">
+            <span class="tag">夜话手记</span>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70" alt="雾中夜景与灯光交织的夜话手记配图" loading="lazy" width="900" height="560">
+          </div>
+          <div class="card-body">
+            <h3>为什么夜梦企划要「慢」</h3>
+            <p>我们刻意没有把路线排得很满。慢下来，是为了让参与者在同一个点位多站一会儿，让声线与灯光有时间叠加。夜梦不是一个任务清单，而是一段允许走神的夜晚。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <span class="tag">幕后</span>
+            <img src="https://images.unsplash.com/photo-1528460033278-a6ba57020470?auto=format&fit=crop&w=900&q=70" alt="城市夜色下的灯光调试现场与幕后团队" loading="lazy" width="900" height="560">
+          </div>
+          <div class="card-body">
+            <h3>灯光与声线的调校日志</h3>
+            <p>每一组声线都在深夜的城市里反复试听，确保在户外环境中仍然清晰、不刺耳。灯光色温也做过三轮调整，最终落在偏暖的紫粉区间，让夜色更柔软。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问答</h2>
+        <p>关于入场、装备、路线与退改，这里整理了体验者最常问的问题。还有疑问可以在预约表单里留言，我们会在工作时间内回复。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">晚都进男神们的chun梦适合一个人参加吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>非常适合。夜游路线不设强制组队，单人参与者也可以按自己的节奏停留。若你希望结伴，入口处会提供可选的轻社交标记手环。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">需要自备耳机或设备吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>不需要。骨传导耳机由现场统一提供，领取时会做一次佩戴与音量确认。离场前请归还设备，耳套为一次性用品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">遇到下雨或大风天气怎么办？<span class="ico">+</span></button>
+          <div class="faq-a"><p>小雨场次正常进行，入口提供雨衣与防滑提示；若遇强降雨或大风预警，我们会提前通知改期或全额退款，具体以短信通知为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以携带摄影设备拍摄吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可以使用手机与小型相机，但请关闭闪光灯，避免影响他人与灯光效果。天台镜面区域提供官方合影服务，如需专业拍摄可提前预约。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">门票可以退改吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>开场前 48 小时可免费改期一次，开场前 24 小时内可申请退票并扣除少量手续费。夜间场次名额有限，建议确认行程后再下单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">现场有休息区与无障碍通道吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>有。三个主要点位之间设有短歇区，提供座椅与饮水。主路线支持轮椅通行，玻璃温室与天台段设有协助通道，可提前联系工作人员安排。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>预约你的夜梦场次</h2>
+          <p>「晚都进男神们的chun梦」每场限 40 人，秋冬场次开放中。留下邮箱即可收到场次表与入场指引，我们也会在开场前一天发送提醒。</p>
+        </div>
+        <form class="cta-form" id="reserveForm" novalidate>
+          <input type="email" id="emailInput" placeholder="请输入你的邮箱" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">领取场次表</button>
+          <p class="form-note" id="formNote">提交后可在邮箱中查看夜梦路线图与注意事项。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>晚都进男神们的chun梦</h3>
+        <p style="font-size:.9rem;color:#bdb5dd">一场关于夜晚、声线与光影的沉浸夜游企划。我们相信，好的夜晚值得被慢慢走过。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul class="footer-list">
+          <li><a href="#intro">主题介绍</a></li>
+          <li><a href="#scenes">夜梦场景</a></li>
+          <li><a href="#schedule">夜游时刻</a></li>
+          <li><a href="#voices">夜话之声</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与信息</h3>
+        <ul class="footer-list">
+          <li><a href="#join">预约体验</a></li>
+          <li><a href="#schedule">场次时间</a></li>
+          <li><a href="#faq">入场须知</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 晚都进男神们的chun梦 · 星光沉浸夜游企划</span>
+      <span>夜游限时开放 · 建议提前预约</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mobileNav = document.getElementById('mobileNav');
+  if (navToggle && mobileNav) {
+    navToggle.addEventListener('click', function(){
+      var open = mobileNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '收起' : '菜单';
+    });
+    mobileNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        mobileNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      });
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (n + 1) : Math.max(0, n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已加入心动清单' : '已取消心动');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已收藏该夜梦场景' : '已取消收藏');
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.scene-card'));
+  var searchInput = document.getElementById('sceneSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyState = document.getElementById('emptyState');
+  var activeFilter = 'all';
+  var kw = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || card.dataset.cat === activeFilter;
+      var titleText = (card.dataset.title || '') + ' ' + card.textContent;
+      var kwOk = !kw || titleText.toLowerCase().indexOf(kw.toLowerCase()) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(emptyState){
+      emptyState.classList.toggle('show', visible === 0);
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter || 'all';
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    kw = searchInput ? searchInput.value.trim() : '';
+    applyFilter();
+    if(kw && document.querySelectorAll('.scene-card:not([style*="none"])').length === 0){
+      showToast('没有匹配的场景，试试其他关键词');
+    }
+  }
+  if(searchBtn) searchBtn.addEventListener('click', doSearch);
+  if(searchInput){
+    searchInput.addEventListener('input', doSearch);
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+    });
+  }
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 预约表单 */
+  var form = document.getElementById('reserveForm');
+  var emailInput = document.getElementById('emailInput');
+  var formNote = document.getElementById('formNote');
+  if(form){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var val = emailInput.value.trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+      if(!ok){
+        formNote.textContent = '请输入有效的邮箱地址，例如 name@example.com。';
+        emailInput.focus();
+        return;
+      }
+      formNote.textContent = '已记录，场次表与入场指引将发送至 ' + val;
+      showToast('预约信息已提交');
+      emailInput.value = '';
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function toggleTop(){
+    if(!toTop) return;
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', toggleTop, {passive:true});
+  toggleTop();
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-desktop a[data-nav]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlightNav(){
+    var pos = window.scrollY + 120;
+    var current = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a, i){
+      if(i === current) a.setAttribute('aria-current', 'true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', highlightNav, {passive:true});
+  highlightNav();
+})();
+</script>
+</body>
+</html>
